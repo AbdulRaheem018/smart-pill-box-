@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Pill System - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fas fa-pills"></i>
+                <span>SMART PILL<br><small>SYSTEM</small></span>
+            </div>
+            <ul>
+                <li class="active"><i class="fas fa-th-large"></i> Dashboard</li>
+                <li><i class="fas fa-calendar-alt"></i> My Schedule</li>
+                <li><i class="fas fa-box"></i> Medicine Box</li>
+                <li><i class="fas fa-history"></i> History</li>
+                <li><i class="fas fa-bell"></i> Alerts</li>
+                <li><i class="fas fa-user-friends"></i> Caregiver</li>
+                <li><i class="fas fa-cog"></i> Settings</li>
+            </ul>
+            <div class="connection-status">
+                <i class="fab fa-bluetooth-b"></i> Connected <small>Pill Box Active</small>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <p>Welcome, <strong>Ramesh</strong> <br><small>Stay healthy, take your medicines on time.</small></p>
+                <div class="user-profile">
+                    <i class="fas fa-wifi"></i>
+                    <i class="fas fa-bell"></i>
+                    <img src="https://via.placeholder.com/40" alt="Profile">
+                    <span>Ramesh <i class="fas fa-chevron-down"></i></span>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="card next-dose">
+                    <h3>Next Dose</h3>
+                    <div class="dose-time">
+                        <i class="fas fa-clock"></i>
+                        <span>08:00 AM</span>
+                    </div>
+                    <p><strong>Tablet 2 - Vitamin</strong></p>
+                    <p class="date">Today, 20 May 2026</p>
+                </div>
+
+                <div class="card pill-box-visual">
+                    <h3>SMART PILL BOX</h3>
+                    <div class="slots-container">
+                        <div class="slot taken"><span>1</span><br><small>Taken</small></div>
+                        <div class="slot pending active"><span>2</span><br><small>Pending</small></div>
+                        <div class="slot pending"><span>3</span><br><small>02:00 PM</small></div>
+                        <div class="slot pending"><span>4</span><br><small>08:00 PM</small></div>
+                        <div class="slot pending"><span>5</span><br><small>10:00 PM</small></div>
+                    </div>
+                </div>
+
+                <div class="card progress-card">
+                    <h3>Today's Progress</h3>
+                    <div class="progress-circle">
+                        <span class="percentage">75%</span>
+                        <small>Completed</small>
+                    </div>
+                </div>
+
+                <div class="card schedule-table">
+                    <h3>Today's Schedule</h3>
+                    <table>
+                        <tr class="taken">
+                            <td>08:00 AM</td>
+                            <td>Tablet 1 - Pain Relief</td>
+                            <td><span class="status">Taken</span></td>
+                        </tr>
+                        <tr class="pending">
+                            <td>08:00 AM</td>
+                            <td>Tablet 2 - Vitamin</td>
+                            <td><span class="status">Pending</span></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="card alerts-panel">
+                    <h3>Recent Alerts</h3>
+                    <div class="alert-item warn">
+                        <i class="fas fa-bell"></i>
+                        <p>It's time to take Tablet 2<br><small>08:00 AM • Today</small></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
